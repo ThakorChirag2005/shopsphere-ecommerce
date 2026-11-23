@@ -14,7 +14,7 @@ import Dashboard from "./pages/admin/Dashboard/Dashboard";
 import Categories from "./pages/admin/Categories/Categories";
 import Inventory from "./pages/admin/Inventory/Inventory";
 import Home from "./pages/storefront/Home/Home";
-import StorefrontProducts from "./pages/admin/Products/Products";
+import StorefrontProducts from "./pages/storefront/Products/Products";
 import ProductDetails from "./pages/storefront/ProductDetails/ProductDetails";
 import Cart from "./pages/storefront/Cart/Cart";
 import Checkout from "./pages/storefront/Checkout/Checkout";
